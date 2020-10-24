@@ -1,30 +1,31 @@
-Web scrapping Repository
+IIIF Repository
 
-1. https://github.com/hicala/scrapy
+1. https://github.com/hicala/awesome-iiif
 
-   Scrapy, a fast high-level web crawling & scraping framework for Python.
-
-   ### Overview
-
-   Scrapy is a fast high-level web crawling and web scraping framework, used to crawl websites and extract structured data from their pages. It can be used    for a wide range of purposes, from data mining to monitoring and automated testing.
-
-   Check the Scrapy homepage at https://scrapy.org for more information, including a list of features.
-
-1. https://github.com/hicala/autoscraper
-
-   A Smart, Automatic, Fast and Lightweight Web Scraper for Python
+   Awesome IIIF-related resources 
 
    ### Overview
 
-   This project is made for automatic web scraping to make scraping easy. It gets a url or the html content of a web page and a list of sample data which  we want to scrape from that page. This data can be text, url or any html tag value of that page. It learns the scraping rules and returns the similar elements. Then you can use this learned object with new urls to get similar content or the exact same element of those new pages.
+   A list of lists of awesome IIIF resources.
 
-1. https://github.com/hicala/scraping-workshop
+   The International Image Interoperability Framework (IIIF) is a group of standard APIs around sharing and reuse of media. It is also a growing community of galleries, libraries, archives, museums, companies, and others who develop the standards and interoperable software implementations. Content includes helpful links around each of the standards, demonstrations of their use, and tutorials and presentations. The list is especially helpful for orienting new community members and developers.
 
-   [Spanish] Scraping workshop: documentación y scripts
+1. https://github.com/hicala/mirador
 
    ### Overview
 
-   Taller de extracción automatizada de datos de páginas web
+   An open-source, web-based 'multi-up' viewer that supports zoom-pan-rotate functionality, ability to display/compare simple images, and images with annotations. 
 
-   Web scraping es una técnica que emplea diferentes tecnologías para extraer datos o información de una página web. Se usa para recoger datos sin  estructura y convertirlos en datos estructurados para posteriormente ser tratados en bases de datos u hojas de cálculo. El taller es una aproximación práctica al scraping con el objetivo de permitir a los asistentes el tratamiento de información útil para sus propios proyectos.
+1. https://github.com/hicala/api
 
+   ### Overview
+
+   Source for API and model specifications documents (api and model) 
+
+1. https://github.com/hicala/iiif-universe
+
+   An IIIF Universe for IIIF catalogs 
+
+   ### Overview
+
+   A Universe is a directory of catalogs published by service providers which lists their available assets. This Universe is intended to present a collection which points to other collections as machine-actionable JSON.
