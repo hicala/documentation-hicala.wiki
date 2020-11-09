@@ -18,15 +18,15 @@ Data Mining
 
 The data contains the following fields( all are declared as a String variable):
 
-    * lat : Latitude
-    * lng: Longitude
-    * desc: Description of the Emergency
-    * zip: Zipcode
-    * title: Title
-    * timeStamp: YYYY-MM-DD HH:MM:SS
-    * twp: Township
-    * addr: Address
-    * e: Dummy variable (always 1)
+* lat : Latitude
+* lng: Longitude
+* desc: Description of the Emergency
+* zip: Zipcode
+* title: Title
+* timeStamp: YYYY-MM-DD HH:MM:SS
+* twp: Township
+* addr: Address
+* e: Dummy variable (always 1)
 
 1. https://github.com/hicala/gdp_python-data-mining
 
