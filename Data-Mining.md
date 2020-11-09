@@ -48,3 +48,15 @@ The data contains the following fields( all are declared as a String variable):
 
    As we already know Piracy still exists in the 21st Century. Piracy is a global crime which impedes the free movement of ships containing people and goods, with its attendant economic ramifications. The perpetrators are usually heavily armed, with sophisticated weapons to enable them to hijack a vessel or vessels and redirect them to their desired location for the payment of an expected ransom.
 
+1. https://github.com/hicala/nba_roster_analytic
+
+   A NBA Statistical Analytical Research: Atlanta Hawks Roster. 2019-2020
+
+   ### Overview
+
+   This study is part of a series of statistical analysis in the composition and salary earned by main and key players in the NBA.
+
+   I am using Beautiful Soup for the this Python app. Beautiful Soup is a Python library for parsing data out of HTML and XML files (aka webpages). It works with your favorite parser to provide idiomatic ways of navigating, searching, and modifying the parse tree.
+
+   The data I used came from Atlanta Hawks Roster from 2019-2020 Championship
+
