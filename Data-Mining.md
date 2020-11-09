@@ -2,7 +2,7 @@ Data Mining
 
 1. https://github.com/hicala/news-classifier
 
-   Tools: Python, Numpy, Seaborn, Matplotlib, Pyplot
+   News Classifier App
 
    ### Overview
 
@@ -10,7 +10,7 @@ Data Mining
 
 1. https://github.com/hicala/prj_911_kaggle
 
-   In this research I am analyzing the 911 call dataset.
+   Data analytical review of the 911 Call incindents in 2016: Pennsylvania, US
 
    ### Overview
 
